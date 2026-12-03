@@ -148,6 +148,11 @@
         "settings": {
           "debug_mode": false
         }
+      },
+      "15661764870572963956": {
+        "type": "shopify://apps/section-conditions/blocks/app-embed/019e7e81-4c65-7629-aa04-ca1788118e08",
+        "disabled": false,
+        "settings": {}
       }
     },
     "color_schemes": {
